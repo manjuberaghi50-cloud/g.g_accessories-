@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G.G Accessories | Shop catalogue and enquiries</title>
+<meta name="description" content="Browse G.G Accessories products, send an enquiry and track its status.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="#home">G.G <b>Accessories</b></a>
+<button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<nav id="nav"><a href="#products">Products</a><a href="#enquire">Enquire</a><a href="#track">Track</a><a href="#visit">Visit us</a></nav></header>
+<main>
+<section id="home" class="hero"><h1>G.G Accessories</h1><p>Browse our shelves online, ask about what you need, and collect from the shop.</p>
+<a class="btn" href="#products">See products</a> <a class="btn ghost wa" target="_blank" rel="noopener">WhatsApp us</a></section>
+<section id="products"><h2>Products</h2><div id="chips" class="chips"></div><div id="grid" class="grid"><p>Loading products…</p></div></section>
+<section id="enquire"><h2>Send an enquiry</h2>
+<p class="note">This is not an online order or payment. The shop confirms availability, safety requirements and collection in person.</p>
+<form id="enqForm">
+<label>Product<select name="product" id="productSelect" required></select></label>
+<label>Your name<input name="name" required minlength="2" maxlength="60" autocomplete="name"></label>
+<label>Mobile number (10 digits)<input name="phone" required type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" autocomplete="tel-national"></label>
+<label>Message<textarea name="message" maxlength="500" rows="3"></textarea></label>
+<button class="btn">Send enquiry</button><p class="msg" role="status"></p></form>
+<div id="confirm" class="panel" hidden><h3>Enquiry received</h3><p>Save this ID to check your status:</p><p id="newCode" class="code"></p><button class="btn" id="copy">Copy ID</button> <button class="btn ghost" id="again">New enquiry</button></div></section>
+<section id="track"><h2>Track your enquiry</h2><form id="trackForm">
+<label>Enquiry ID<input name="code" required maxlength="13" placeholder="GG-XXXXXXXXXX"></label>
+<label>Mobile number used<input name="phone" required type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10"></label>
+<button class="btn">Check status</button></form><div id="result" role="status"></div></section>
+<section id="visit"><h2>Visit us</h2><div class="panel"><p id="address"></p><p id="hours"></p><p><a id="tel"></a></p><a class="btn wa" target="_blank" rel="noopener">Chat on WhatsApp</a></div></section>
+</main>
+<footer>© G.G Accessories · <a href="admin.html">Admin</a></footer>
+<a class="fab wa" target="_blank" rel="noopener">WhatsApp</a>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="script.js"></script>
+</body></html>

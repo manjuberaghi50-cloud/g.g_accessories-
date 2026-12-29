@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>G.G Accessories | Admin</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="logo" href="index.html">G.G <b>Admin</b></a><button class="btn ghost" id="logout" hidden>Log out</button></header>
+<main>
+<section id="loginView"><h2>Admin login</h2><form id="loginForm">
+<label>Email<input type="email" name="email" required autocomplete="username"></label>
+<label>Password<input type="password" name="password" required minlength="8" autocomplete="current-password"></label>
+<button class="btn">Log in</button><p class="msg" role="status"></p></form></section>
+<div id="dash" hidden>
+<section><h2>Dashboard</h2><div class="stats" id="stats"></div></section>
+<section><h2>Products</h2><form id="productForm">
+<input type="hidden" name="id">
+<label>Name<input name="name" required minlength="2" maxlength="80"></label>
+<label>Category<input name="category" required maxlength="40"></label>
+<label>Price (₹)<input name="price" type="number" required min="0" max="10000000" step="0.01"></label>
+<label>Description<textarea name="description" maxlength="500" rows="3"></textarea></label>
+<label>Availability<select name="availability"><option value="in_stock">Available</option><option value="limited">Limited stock</option><option value="out_of_stock">Out of stock</option></select></label>
+<label>Photo (JPG, PNG or WebP, up to 2 MB)<input name="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<button class="btn">Save product</button><button type="reset" class="btn ghost">Clear form</button><p class="msg" role="status"></p></form>
+<div class="grid" id="adminProducts"></div></section>
+<section><h2>Enquiries</h2><label>Show<select id="filter"><option value="">All</option><option>pending</option><option>approved</option><option>rejected</option><option>completed</option></select></label><br>
+<button class="btn ghost" id="refresh">Refresh</button><div class="grid" id="enquiries"></div></section>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="script.js"></script>
+<script src="admin.js"></script>
+</body></html>
