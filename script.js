@@ -4,9 +4,8 @@ const CONFIG = {
   key: 'sb_publishable_R_j7lQYfxHORwfiORqueyg_ykglRg4Q',   // never the service_role / secret key
   whatsapp: '',               // 91 + shop number
   phone: '',
-  address: 'D-11 d-block hastal vihar uttam nagar new Delhi 110059 
-    holy chowk park puja public school road shiv shakti property back side shop',
-  hours: ''
+  address: 'D-11 d-block hastal vihar uttam nagar new Delhi 110059 holy chowk park puja public school road shiv shakti property back side shop',
+  hours: '10:00 AM to 9:00 PM'
 };
 const db = supabase.createClient(CONFIG.url, CONFIG.key);
 const $ = s => document.querySelector(s);
