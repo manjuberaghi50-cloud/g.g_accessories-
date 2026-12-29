@@ -42,3 +42,5 @@ footer{text-align:center;padding:24px 16px 90px;border-top:1px solid var(--line)
 @keyframes in{from{opacity:0;transform:translateY(12px)}}
 @media(min-width:760px){#menu{display:none}nav,nav.open{display:flex;gap:24px;width:auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.body p{white-space:pre-line}
+.card img{object-fit:contain}
